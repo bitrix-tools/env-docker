@@ -34,7 +34,7 @@ volumes:
     driver: local
 services:
   memcached:
-    image: docker.io/library/memcached:1.6.45-alpine
+    image: docker.io/library/memcached:1.6.46-alpine
     container_name: dev_memcached
     restart: unless-stopped
     env_file:

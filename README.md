@@ -3198,13 +3198,13 @@ docker compose up -d
 В этот список попадают (формат `название`:`полный_тег_с_указанием_версии_и_ос`):
 - `postgres:16.16-trixie`
 - `redis:8.2.11-alpine`
-- `memcached:1.6.45-alpine`
+- `memcached:1.6.46-alpine`
 
 Можно предварительно скачать ПО из списка выше с помощью команд:
 ```bash
 docker pull docker.io/library/postgres:16.16-trixie
 docker pull docker.io/library/redis:8.2.11-alpine
-docker pull docker.io/library/memcached:1.6.45-alpine
+docker pull docker.io/library/memcached:1.6.46-alpine
 ```
 
 <a id="bitriximages"></a>
