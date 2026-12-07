@@ -3102,7 +3102,7 @@ docker compose up -d
 До первого запуска проекта редактируем файл `docker-compose.yml`, в разделе `services` находим сервис `mysql`. В строку с текущей версией `8.0.x` добавляем `#`, в строке с версией `8.4.x` убираем `#`. Итоговый вид:
 ```bash
 #image: quay.io/bitrix24/percona-server:8.0.46-v1-rhel
-image: quay.io/bitrix24/percona-server:8.4.11-v1-rhel
+image: quay.io/bitrix24/percona-server:8.4.13-v1-rhel
 #image: quay.io/bitrix24/percona-server:9.7.2-v1-rhel
 ```
 
@@ -3111,7 +3111,7 @@ image: quay.io/bitrix24/percona-server:8.4.11-v1-rhel
 docker compose up -d
 ```
 
-Таким образом MySQL будет использовать контейнер с версией `8.4.11`.
+Таким образом MySQL будет использовать контейнер с версией `8.4.13`.
 
 Для версий `9.7.x` настройку выполняем аналогичные образом.
 
@@ -3215,9 +3215,9 @@ docker pull docker.io/library/memcached:1.6.46-alpine
 
 Также нам понадобятся:
 - база данных MySQL:
-  - используем стабильный образ `percona/percona-server:8.0.46` / `percona/percona-server:8.4.11` / `percona/percona-server:9.7.2`
+  - используем стабильный образ `percona/percona-server:8.0.46` / `percona/percona-server:8.4.13` / `percona/percona-server:9.7.2`
   - добавляем слоем сверху конфигурацию бд
-  - собираем `bitrix24/percona-server:8.0.46-v1-rhel` / `bitrix24/percona-server:8.4.11-v1-rhel` / `bitrix24/percona-server:9.7.2-v1-rhel`
+  - собираем `bitrix24/percona-server:8.0.46-v1-rhel` / `bitrix24/percona-server:8.4.13-v1-rhel` / `bitrix24/percona-server:9.7.2-v1-rhel`
 - веб-сервер:
   - используем стабильный образ `nginx:1.30.8-alpine-slim`
   - добавляем модули слоем сверху
@@ -3253,7 +3253,7 @@ docker pull docker.io/library/memcached:1.6.46-alpine
 Для сборки нам понадобятся следующие образы (их можно предварительно скачать, используя команды):
 ```bash
 docker pull docker.io/library/percona/percona-server:8.0.46
-docker pull docker.io/library/percona/percona-server:8.4.11
+docker pull docker.io/library/percona/percona-server:8.4.13
 docker pull docker.io/library/percona/percona-server:9.7.2
 docker pull docker.io/library/nginx:1.30.8-alpine-slim
 docker pull docker.io/library/php:8.2.36-fpm-alpine3.23
@@ -3321,8 +3321,8 @@ docker buildx build --platform linux/arm64,linux/amd64 --provenance=false -f Doc
 
 - `bitrix24/percona-server` для версии `8.4.x`:
 ```bash
-cd env-docker/sources/bxpercona8411/
-docker buildx build --platform linux/arm64,linux/amd64 --provenance=false -f Dockerfile -t bitrix24/percona-server:8.4.11-v1-rhel --no-cache .
+cd env-docker/sources/bxpercona8413/
+docker buildx build --platform linux/arm64,linux/amd64 --provenance=false -f Dockerfile -t bitrix24/percona-server:8.4.13-v1-rhel --no-cache .
 ```
 
 - `bitrix24/percona-server` для версии `9.7.x`:
