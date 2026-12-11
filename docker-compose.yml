@@ -153,7 +153,7 @@ services:
   mysql:
     image: quay.io/bitrix24/percona-server:8.0.46-v1-rhel
     #image: quay.io/bitrix24/percona-server:8.4.13-v1-rhel
-    #image: quay.io/bitrix24/percona-server:9.7.2-v1-rhel
+    #image: quay.io/bitrix24/percona-server:9.7.4-v1-rhel
     container_name: dev_mysql
     restart: unless-stopped
     env_file:
