@@ -65,12 +65,12 @@ services:
     #image: docker.io/library/redis:7.2.17-alpine
     #image: docker.io/library/redis:7.4.12-alpine
     #image: docker.io/library/redis:8.0.6-alpine
-    image: docker.io/library/redis:8.2.11-alpine
-    #image: docker.io/library/redis:8.4.8-alpine
-    #image: docker.io/library/redis:8.6.8-alpine
-    #image: docker.io/library/redis:8.8.4-alpine
-    #image: docker.io/library/redis:8.10.3-alpine
-    #image: docker.io/library/redis:8.12.0-alpine
+    image: docker.io/library/redis:8.2.13-alpine
+    #image: docker.io/library/redis:8.4.10-alpine
+    #image: docker.io/library/redis:8.6.10-alpine
+    #image: docker.io/library/redis:8.8.6-alpine
+    #image: docker.io/library/redis:8.10.5-alpine
+    #image: docker.io/library/redis:8.12.2-alpine
     container_name: dev_redis
     restart: unless-stopped
     command: redis-server /usr/local/etc/redis/redis.conf

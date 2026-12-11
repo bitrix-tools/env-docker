@@ -3043,12 +3043,12 @@ Lego 4.35.x
 #image: docker.io/library/redis:7.2.17-alpine
 #image: docker.io/library/redis:7.4.12-alpine
 #image: docker.io/library/redis:8.0.6-alpine
-#image: docker.io/library/redis:8.2.11-alpine
-image: docker.io/library/redis:8.4.8-alpine
-#image: docker.io/library/redis:8.6.8-alpine
-#image: docker.io/library/redis:8.8.4-alpine
-#image: docker.io/library/redis:8.10.3-alpine
-#image: docker.io/library/redis:8.12.0-alpine
+#image: docker.io/library/redis:8.2.13-alpine
+image: docker.io/library/redis:8.4.10-alpine
+#image: docker.io/library/redis:8.6.10-alpine
+#image: docker.io/library/redis:8.8.6-alpine
+#image: docker.io/library/redis:8.10.5-alpine
+#image: docker.io/library/redis:8.12.2-alpine
 ```
 
 Запускаем все контейнеры, оставляем их работать в фоне:
@@ -3056,7 +3056,7 @@ image: docker.io/library/redis:8.4.8-alpine
 docker compose up -d
 ```
 
-Таким образом Redis будет использовать контейнер с версией `8.4.8`.
+Таким образом Redis будет использовать контейнер с версией `8.4.10`.
 
 Для версий `7.2.x`, `7.4.x`, `8.0.x`, `8.6.x`, `8.8.x`, `8.10.x`, `8.12.x` настройку выполняем аналогичным образом.
 
@@ -3197,13 +3197,13 @@ docker compose up -d
 
 В этот список попадают (формат `название`:`полный_тег_с_указанием_версии_и_ос`):
 - `postgres:16.16-trixie`
-- `redis:8.2.11-alpine`
+- `redis:8.2.13-alpine`
 - `memcached:1.6.46-alpine`
 
 Можно предварительно скачать ПО из списка выше с помощью команд:
 ```bash
 docker pull docker.io/library/postgres:16.16-trixie
-docker pull docker.io/library/redis:8.2.11-alpine
+docker pull docker.io/library/redis:8.2.13-alpine
 docker pull docker.io/library/memcached:1.6.46-alpine
 ```
 
